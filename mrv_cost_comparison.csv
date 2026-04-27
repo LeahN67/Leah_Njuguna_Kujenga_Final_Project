@@ -1,0 +1,8 @@
+method,mrv_cost_usd_per_tco2e,setup_cost_usd,turnaround_days,requires_field_visit,suitable_smallholder,source
+GreenScope dMRV (satellite),0.3,800,3,No,Yes,GreenScope 2026
+In-situ soil sampling (basic),2.5,5000,45,Yes,Marginal,WB CPR 2023
+In-situ soil sampling (full),8.0,15000,90,Yes,No,WB CPR 2023
+Third-party auditor (standard),15.0,25000,120,Yes,No,WB CPR 2023
+Third-party auditor (premium),25.0,40000,180,Yes,No,WB CPR 2023
+Verra VCS project audit,30.0,60000,270,Yes,No,Verra 2024
+Gold Standard full verification,45.0,90000,365,Yes,No,Gold Standard 2024
